@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T08:42:39.044510+00:00",
+  "fetched_at": "2026-11-29T08:22:34.874548+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -58956,7 +58956,7 @@
       "dblp": "coco",
       "year": 2027,
       "id": "ccc27",
-      "link": "https://computationalcomplexity.org/",
+      "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
       "date": "July 19-22, 2027",
       "place": "Seattle, Washington, USA",
       "country": "USA",
@@ -58964,7 +58964,7 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-02-05 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
