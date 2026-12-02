@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T17:04:53.856254+00:00",
+  "fetched_at": "2026-12-02T22:27:29.074257+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -59519,7 +59519,7 @@
           "comment": "Round 1"
         },
         {
-          "deadline": "2026-12-01 23:59:59",
+          "deadline": "2026-12-15 23:59:59",
           "abstract_deadline": null,
           "comment": "Round 2"
         }
@@ -60711,6 +60711,37 @@
           "deadline": "2026-12-01 23:59:59",
           "abstract_deadline": null,
           "comment": "ToSC, Volume 2027, Issue 1 Submission deadline"
+        }
+      ]
+    },
+    {
+      "title": "FTC",
+      "description": "Future Technologies Conference",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "ftc",
+      "year": 2027,
+      "id": "ftc27",
+      "link": "https://saiconference.com/FTC",
+      "date": "October 14-15, 2027",
+      "place": "Nice, France",
+      "country": "France",
+      "region": "Nice",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2026-12-15 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Round 1"
+        },
+        {
+          "deadline": "2027-01-15 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Round 2"
         }
       ]
     },
@@ -62474,12 +62505,12 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "2026-11-15 23:59:59",
+          "deadline": "2026-11-01 23:59:59",
           "abstract_deadline": null,
           "comment": "Round 1"
         },
         {
-          "deadline": "2026-12-01 23:59:59",
+          "deadline": "2026-12-15 23:59:59",
           "abstract_deadline": null,
           "comment": "Round 2"
         }
@@ -62602,15 +62633,15 @@
       "year": 2027,
       "id": "miccai27",
       "link": "https://conferences.miccai.org/2027/en/",
-      "date": "September 26 - October 1, 2027",
+      "date": "September 28-30, 2027",
       "place": "Auckland, New Zealand",
       "country": "New Zealand",
       "region": "Auckland",
-      "timezone": "UTC-8",
+      "timezone": "PT",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": "TBD",
+          "deadline": "2027-02-25 23:59:59",
+          "abstract_deadline": "2027-02-11 23:59:59",
           "comment": ""
         }
       ]
@@ -63207,6 +63238,32 @@
       ]
     },
     {
+      "title": "PG",
+      "description": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
+      "sub": "CG",
+      "sub_name": "计算机图形学与多媒体",
+      "sub_name_en": "Graphics",
+      "ccf_rank": "B",
+      "core_rank": "N",
+      "thcpl_rank": "B",
+      "dblp": "pg",
+      "year": 2027,
+      "id": "pg27",
+      "link": "https://pacificgraphics2027.github.io/",
+      "date": "October 10-13, 2027",
+      "place": "Hong Kong, China",
+      "country": "China",
+      "region": "Hong Kong",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "PKC",
       "description": "International Conference on Practice and Theory of Public-Key Cryptography",
       "sub": "SC",
@@ -63641,7 +63698,7 @@
           "comment": "Round 1"
         },
         {
-          "deadline": "2026-12-01 23:59:59",
+          "deadline": "2026-12-15 23:59:59",
           "abstract_deadline": null,
           "comment": "Round 2"
         }
