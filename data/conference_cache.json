@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T01:48:11.348039+00:00",
+  "fetched_at": "2026-12-05T08:50:53.824898+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -1480,6 +1480,32 @@
           "deadline": "2021-06-12 23:59:59",
           "abstract_deadline": null,
           "comment": "Conference proceedings track"
+        }
+      ]
+    },
+    {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2021,
+      "id": "chase21",
+      "link": "https://conferences.computer.org/chase2021/",
+      "date": "December 16-17, 2021",
+      "place": "Washington D.C., USA",
+      "country": "USA",
+      "region": "Washington D.C.",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2021-07-16 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
         }
       ]
     },
@@ -10783,6 +10809,32 @@
           "deadline": "2022-06-12 23:59:59",
           "abstract_deadline": null,
           "comment": "Conference second call"
+        }
+      ]
+    },
+    {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2022,
+      "id": "chase22",
+      "link": "https://conferences.computer.org/chase2022/",
+      "date": "November 17-19, 2022",
+      "place": "Arlington, Virginia, USA",
+      "country": "USA",
+      "region": "Arlington, Virginia",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2022-06-10 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
         }
       ]
     },
@@ -20215,6 +20267,32 @@
       ]
     },
     {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2023,
+      "id": "chase23",
+      "link": "https://chase23.sigbed.org/",
+      "date": "June 21-23, 2023",
+      "place": "Orlando, FL, USA",
+      "country": "USA",
+      "region": "Orlando, FL",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2022-12-23 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "CHES",
       "description": "International Conference on Cryptographic Hardware and Embedded Systems",
       "sub": "SC",
@@ -21243,6 +21321,32 @@
         {
           "deadline": "2023-02-14 00:00:00",
           "abstract_deadline": "2023-02-03 00:00:00",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "DSC",
+      "description": "International Conference on Data Science in Cyberspace",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "dsc",
+      "year": 2023,
+      "id": "dsc23",
+      "link": "https://dsc.pcl.ac.cn/2023",
+      "date": "August 18-20, 2023",
+      "place": "Hefei, China",
+      "country": "China",
+      "region": "Hefei",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2023-06-25 23:59:59",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
@@ -29812,6 +29916,32 @@
       ]
     },
     {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2024,
+      "id": "chase24",
+      "link": "https://conferences.computer.org/chase2024/",
+      "date": "June 19-21, 2024",
+      "place": "Wilmington, Delaware, USA",
+      "country": "USA",
+      "region": "Wilmington, Delaware",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2024-01-07 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "CHES",
       "description": "International Conference on Cryptographic Hardware and Embedded Systems",
       "sub": "SC",
@@ -30918,6 +31048,32 @@
         {
           "deadline": "2024-02-08 23:59:59",
           "abstract_deadline": "2024-02-01 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "DSC",
+      "description": "International Conference on Data Science in Cyberspace",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "dsc",
+      "year": 2024,
+      "id": "dsc24",
+      "link": "https://dsc.pcl.ac.cn/2024/",
+      "date": "August 23-26, 2024",
+      "place": "Jinan, China",
+      "country": "China",
+      "region": "Jinan",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2024-06-10 23:59:59",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
@@ -39695,6 +39851,32 @@
       ]
     },
     {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2025,
+      "id": "chase25",
+      "link": "https://conferences.computer.org/chase2025/",
+      "date": "June 24-26, 2025",
+      "place": "Manhattan, New York City, USA",
+      "country": "USA",
+      "region": "Manhattan, New York City",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2025-01-07 16:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "CHES",
       "description": "International Conference on Cryptographic Hardware and Embedded Systems",
       "sub": "SC",
@@ -40816,6 +40998,32 @@
         {
           "deadline": "2025-01-20 23:59:59",
           "abstract_deadline": "2025-01-13 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "DSC",
+      "description": "International Conference on Data Science in Cyberspace",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "dsc",
+      "year": 2025,
+      "id": "dsc25",
+      "link": "https://dsc.pcl.ac.cn/2025/",
+      "date": "August 15-17, 2025",
+      "place": "Xiong’an, China",
+      "country": "China",
+      "region": "Xiong’an",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2025-06-20 23:59:59",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
@@ -49541,6 +49749,32 @@
       ]
     },
     {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2026,
+      "id": "chase26",
+      "link": "https://conferences.computer.org/chase2026/",
+      "date": "August 4-6, 2026",
+      "place": "Pittsburgh, PA, USA",
+      "country": "USA",
+      "region": "Pittsburgh, PA",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2026-02-16 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "CHES",
       "description": "International Conference on Cryptographic Hardware and Embedded Systems",
       "sub": "SC",
@@ -50699,6 +50933,32 @@
         {
           "deadline": "2026-01-19 23:59:59",
           "abstract_deadline": "2026-01-09 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "DSC",
+      "description": "International Conference on Data Science in Cyberspace",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "dsc",
+      "year": 2026,
+      "id": "dsc26",
+      "link": "https://dsc.pcl.ac.cn/2026/",
+      "date": "November 6-8, 2026",
+      "place": "Qingdao, China",
+      "country": "China",
+      "region": "Qingdao",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2026-09-05 23:59:59",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
@@ -59016,9 +59276,14 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": null,
-          "comment": ""
+          "deadline": "2027-01-15 23:59:59",
+          "abstract_deadline": "2027-01-11 23:59:59",
+          "comment": "Cycle 1"
+        },
+        {
+          "deadline": "2027-04-19 23:59:59",
+          "abstract_deadline": "2027-04-12 23:59:59",
+          "comment": "Cycle 2"
         }
       ]
     },
@@ -59071,6 +59336,32 @@
           "deadline": "2027-04-21 11:59:59",
           "abstract_deadline": null,
           "comment": "Regular conference papers (LNCS proceedings track)"
+        }
+      ]
+    },
+    {
+      "title": "CHASE",
+      "description": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "N",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "chase",
+      "year": 2027,
+      "id": "chase27",
+      "link": "https://conferences.computer.org/chase2027/",
+      "date": "Early August, 2027",
+      "place": "Chapel Hill, NC, USA",
+      "country": "USA",
+      "region": "Chapel Hill, NC",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-01-31 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
         }
       ]
     },
