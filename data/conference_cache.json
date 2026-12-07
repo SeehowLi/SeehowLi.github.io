@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T08:36:28.016066+00:00",
+  "fetched_at": "2026-12-07T09:31:54.437785+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -59352,7 +59352,7 @@
       "year": 2027,
       "id": "chase27",
       "link": "https://conferences.computer.org/chase2027/",
-      "date": "Early August, 2027",
+      "date": "August 2-5, 2027",
       "place": "Chapel Hill, NC, USA",
       "country": "USA",
       "region": "Chapel Hill, NC",
@@ -60120,7 +60120,7 @@
       "year": 2027,
       "id": "eacl27",
       "link": "https://2027.eacl.org/",
-      "date": "March 9-14, 2027",
+      "date": "March 10-12, 2027",
       "place": "Athens, Greece",
       "country": "Greece",
       "region": "Athens",
@@ -60210,9 +60210,9 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "2027-04-14 23:59:59",
-          "abstract_deadline": null,
-          "comment": ""
+          "deadline": "2027-04-30 23:59:59",
+          "abstract_deadline": "2027-04-26 23:59:59",
+          "comment": "Main track; phase 1 notification June 11; author response June 26-30."
         }
       ]
     },
@@ -65040,9 +65040,14 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-03-16 23:59:59",
           "abstract_deadline": null,
-          "comment": ""
+          "comment": "Spring deadline; USENIX preliminary CFP"
+        },
+        {
+          "deadline": "2027-09-07 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Fall deadline; USENIX preliminary CFP"
         }
       ]
     },
