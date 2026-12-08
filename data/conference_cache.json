@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T09:31:54.437785+00:00",
+  "fetched_at": "2026-12-08T11:41:35.240001+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -8808,6 +8808,32 @@
           "deadline": "2021-04-30 05:00:00",
           "abstract_deadline": null,
           "comment": "Regular round"
+        }
+      ]
+    },
+    {
+      "title": "SSTD",
+      "description": "International Symposium on Spatial and Temporal Data",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "N",
+      "dblp": "ssd",
+      "year": 2021,
+      "id": "sstd21",
+      "link": "https://sstd2021.github.io/",
+      "date": "August 23-25, 2021",
+      "place": "Virtual",
+      "country": "Virtual",
+      "region": "Virtual",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2021-04-23 23:59:59",
+          "abstract_deadline": "2021-04-09 23:59:59",
+          "comment": "Regular research papers; extended from April 2 / April 9, 2021"
         }
       ]
     },
@@ -27901,6 +27927,32 @@
           "deadline": "2023-03-25 23:59:59",
           "abstract_deadline": null,
           "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "SSTD",
+      "description": "International Symposium on Spatial and Temporal Data",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "N",
+      "dblp": "ssd",
+      "year": 2023,
+      "id": "sstd23",
+      "link": "https://sstd2023.github.io/",
+      "date": "August 23-25, 2023",
+      "place": "Calgary, Alberta, Canada",
+      "country": "Canada",
+      "region": "Calgary, Alberta",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2023-05-20 23:59:59",
+          "abstract_deadline": "2023-05-20 23:59:59",
+          "comment": "Regular research papers; extended from April 29 / May 6, 2023 (firm)"
         }
       ]
     },
@@ -47669,6 +47721,32 @@
       ]
     },
     {
+      "title": "SSTD",
+      "description": "International Symposium on Spatial and Temporal Data",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "N",
+      "dblp": "ssd",
+      "year": 2025,
+      "id": "sstd25",
+      "link": "https://sstd2025.github.io/",
+      "date": "August 25-27, 2025",
+      "place": "Osaka, Japan",
+      "country": "Japan",
+      "region": "Osaka",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2025-05-18 23:59:59",
+          "abstract_deadline": "2025-05-11 23:59:59",
+          "comment": "Regular research papers; extended from April 27 / May 4, 2025"
+        }
+      ]
+    },
+    {
       "title": "STOC",
       "description": "ACM Symposium on the Theory of Computing",
       "sub": "CT",
@@ -62777,6 +62855,32 @@
       ]
     },
     {
+      "title": "IWQoS",
+      "description": "IEEE/ACM International Symposium on Quality of Service",
+      "sub": "NW",
+      "sub_name": "计算机网络",
+      "sub_name_en": "Network System",
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "thcpl_rank": "B",
+      "dblp": "iwqos",
+      "year": 2027,
+      "id": "iwqos27",
+      "link": "https://iwqos2027.ieee-iwqos.org/",
+      "date": "June 7-9, 2027",
+      "place": "Atlanta, Georgia, United States",
+      "country": "United States",
+      "region": "Atlanta, Georgia",
+      "timezone": "UTC-5",
+      "timeline": [
+        {
+          "deadline": "2027-02-01 00:00:00",
+          "abstract_deadline": "2027-01-25 00:00:00",
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "IntelliSys",
       "description": "Intelligent Systems Conference",
       "sub": "AI",
@@ -62950,7 +63054,7 @@
       "year": 2027,
       "id": "mlsys27",
       "link": "https://mlsys.org/",
-      "date": "June 21-25, 2027",
+      "date": "June 22-24, 2027",
       "place": "Bellevue, Washington, USA",
       "country": "USA",
       "region": "Bellevue, Washington",
@@ -64568,6 +64672,37 @@
           "deadline": "2027-02-07 23:59:59",
           "abstract_deadline": "2027-01-31 23:59:59",
           "comment": "First review notification: Mar 26, 2027; revised paper due: Apr 23, 2027"
+        }
+      ]
+    },
+    {
+      "title": "SSTD",
+      "description": "International Symposium on Spatial and Temporal Data",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "N",
+      "dblp": "ssd",
+      "year": 2027,
+      "id": "sstd27",
+      "link": "https://sstdconf27.github.io/",
+      "date": "TBD",
+      "place": "Raleigh, North Carolina, USA",
+      "country": "USA",
+      "region": "Raleigh, North Carolina",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2026-12-19 23:59:59",
+          "abstract_deadline": "2026-12-13 23:59:59",
+          "comment": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)"
+        },
+        {
+          "deadline": "2027-04-11 23:59:59",
+          "abstract_deadline": "2027-04-04 23:59:59",
+          "comment": "Round 2; Regular research papers; notification June 2027 (TBD)"
         }
       ]
     },
