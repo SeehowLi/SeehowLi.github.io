@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T15:24:48.021163+00:00",
+  "fetched_at": "2026-12-13T14:12:20.193119+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -62268,6 +62268,32 @@
       ]
     },
     {
+      "title": "IEEE VIS",
+      "description": "IEEE Visualization Conference",
+      "sub": "CG",
+      "sub_name": "计算机图形学与多媒体",
+      "sub_name_en": "Graphics",
+      "ccf_rank": "A",
+      "core_rank": "A",
+      "thcpl_rank": "A",
+      "dblp": "visualization",
+      "year": 2027,
+      "id": "vis27",
+      "link": "https://ieeevis.org/year/2027/welcome/",
+      "date": "November 7-12, 2027",
+      "place": "Chicago, Illinois, USA",
+      "country": "USA",
+      "region": "Chicago, Illinois",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-03-31 23:59:59",
+          "abstract_deadline": "2027-03-21 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "IEEE VR",
       "description": "IEEE Virtual Reality",
       "sub": "CG",
@@ -63794,6 +63820,32 @@
       ]
     },
     {
+      "title": "PRCV",
+      "description": "Chinese Conference on Pattern Recognition and Computer Vision",
+      "sub": "CG",
+      "sub_name": "计算机图形学与多媒体",
+      "sub_name_en": "Graphics",
+      "ccf_rank": "C",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "prcv",
+      "year": 2027,
+      "id": "prcv27",
+      "link": "https://www.prcv.cn/",
+      "date": "October 15-17, 2027",
+      "place": "Dunhuang, China",
+      "country": "China",
+      "region": "Dunhuang",
+      "timezone": "UTC+8",
+      "timeline": [
+        {
+          "deadline": "2027-06-10 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "PacificVis",
       "description": "IEEE Pacific Visualization Symposium",
       "sub": "CG",
@@ -64688,7 +64740,7 @@
       "year": 2027,
       "id": "sstd27",
       "link": "https://sstdconf27.github.io/",
-      "date": "TBD",
+      "date": "September 1-3, 2027",
       "place": "Raleigh, North Carolina, USA",
       "country": "USA",
       "region": "Raleigh, North Carolina",
