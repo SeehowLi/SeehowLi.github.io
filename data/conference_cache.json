@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T14:12:20.193119+00:00",
+  "fetched_at": "2026-12-14T15:20:08.588761+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -60340,9 +60340,9 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": null,
-          "comment": ""
+          "deadline": "2027-03-12 23:59:59",
+          "abstract_deadline": "2027-03-05 23:59:59",
+          "comment": "Research track"
         }
       ]
     },
@@ -60568,8 +60568,8 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "2026-12-15 23:59:59",
-          "abstract_deadline": "2026-12-08 23:59:59",
+          "deadline": "2026-12-22 23:59:59",
+          "abstract_deadline": "2026-12-15 23:59:59",
           "comment": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision."
         }
       ]
@@ -61425,7 +61425,7 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-03-16 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
@@ -64052,8 +64052,8 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": null,
+          "deadline": "2027-04-08 23:59:59",
+          "abstract_deadline": "2027-04-01 23:59:59",
           "comment": ""
         }
       ]
@@ -64843,6 +64843,32 @@
           "deadline": "2026-11-05 23:59:59",
           "abstract_deadline": "2026-10-29 23:59:59",
           "comment": "2nd deadline"
+        }
+      ]
+    },
+    {
+      "title": "UAI",
+      "description": "Conference on Uncertainty in Artificial Intelligence",
+      "sub": "AI",
+      "sub_name": "人工智能",
+      "sub_name_en": "Artificial Intelligence",
+      "ccf_rank": "B",
+      "core_rank": "A",
+      "thcpl_rank": "B",
+      "dblp": "uai",
+      "year": 2027,
+      "id": "uai27",
+      "link": "https://www.auai.org/uai2027/",
+      "date": "August 17-19, 2027",
+      "place": "Toronto, Canada",
+      "country": "Canada",
+      "region": "Toronto",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
         }
       ]
     },
