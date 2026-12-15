@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T15:20:08.588761+00:00",
+  "fetched_at": "2026-12-15T20:03:39.154017+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -60492,6 +60492,37 @@
       ]
     },
     {
+      "title": "ESORICS",
+      "description": "European Symposium on Research in Computer Security",
+      "sub": "SC",
+      "sub_name": "网络与信息安全",
+      "sub_name_en": "Network and System Security",
+      "ccf_rank": "B",
+      "core_rank": "A",
+      "thcpl_rank": "B",
+      "dblp": "esorics",
+      "year": 2027,
+      "id": "esorics27",
+      "link": "https://www.esorics2027.org/",
+      "date": "September 13-15, 2027",
+      "place": "Vienna, Austria",
+      "country": "Austria",
+      "region": "Vienna",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-01-08 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Winter"
+        },
+        {
+          "deadline": "2027-04-20 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Spring"
+        }
+      ]
+    },
+    {
       "title": "ESWC",
       "description": "European Semantic Web Conference",
       "sub": "DB",
@@ -61046,7 +61077,7 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "2026-10-02 23:59:59",
+          "deadline": "2026-10-03 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
@@ -64740,7 +64771,7 @@
       "year": 2027,
       "id": "sstd27",
       "link": "https://sstdconf27.github.io/",
-      "date": "September 1-3, 2027",
+      "date": "August 9-11, 2027",
       "place": "Raleigh, North Carolina, USA",
       "country": "USA",
       "region": "Raleigh, North Carolina",
@@ -64866,7 +64897,7 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-02-26 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
