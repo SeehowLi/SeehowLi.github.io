@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T12:07:19.510269+00:00",
+  "fetched_at": "2026-12-17T06:55:33.698462+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -59888,9 +59888,14 @@
           "comment": "Round 1"
         },
         {
-          "deadline": "2026-12-15 23:59:59",
+          "deadline": "2026-12-01 23:59:59",
           "abstract_deadline": null,
           "comment": "Round 2"
+        },
+        {
+          "deadline": "2027-01-15 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Late Breaking Round"
         }
       ]
     },
