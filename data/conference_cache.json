@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T06:18:48.930895+00:00",
+  "fetched_at": "2026-12-19T05:57:11.173735+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -65375,6 +65375,37 @@
           "deadline": "TBD",
           "abstract_deadline": null,
           "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "PODS",
+      "description": "ACM Symposium on Principles of Database Systems",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "B",
+      "core_rank": "A*",
+      "thcpl_rank": "A",
+      "dblp": "pods",
+      "year": 2028,
+      "id": "pods28",
+      "link": "https://2028.sigmod.org/calls/pods-research/",
+      "date": "June 17-23, 2028",
+      "place": "Seoul, South Korea",
+      "country": "South Korea",
+      "region": "Seoul",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-06-02 23:59:59",
+          "abstract_deadline": "2027-05-26 23:59:59",
+          "comment": "First Submission Cycle"
+        },
+        {
+          "deadline": "2027-12-08 23:59:59",
+          "abstract_deadline": "2027-12-01 23:59:59",
+          "comment": "Second Submission Cycle"
         }
       ]
     },
