@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T07:07:19.488609+00:00",
+  "fetched_at": "2026-12-25T07:28:32.456981+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -59589,6 +59589,32 @@
       ]
     },
     {
+      "title": "CIKM",
+      "description": "ACM International Conference on Information and Knowledge Management",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "B",
+      "core_rank": "A",
+      "thcpl_rank": "B",
+      "dblp": "cikm",
+      "year": 2027,
+      "id": "cikm27",
+      "link": "https://cikm2027.org/",
+      "date": "November 1-5, 2027",
+      "place": "International Convention Centre Sydney, Sydney, Australia",
+      "country": "Australia",
+      "region": "International Convention Centre Sydney, Sydney",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "CLEF",
       "description": "Conference and Labs of the Evaluation Forum",
       "sub": "DB",
@@ -59601,14 +59627,14 @@
       "year": 2027,
       "id": "clef27",
       "link": "https://clef2027.clef-initiative.eu/",
-      "date": "September 14-17, 2027",
+      "date": "September 7-10, 2027",
       "place": "Bucharest, Romania",
       "country": "Romania",
       "region": "Bucharest",
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-05-18 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
@@ -60497,6 +60523,32 @@
       ]
     },
     {
+      "title": "ER",
+      "description": "International Conference on Conceptual Modeling",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "C",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "er",
+      "year": 2027,
+      "id": "er27",
+      "link": "https://er2027.dsi.uminho.pt/",
+      "date": "October 19-22, 2027",
+      "place": "Guimarães, Portugal",
+      "country": "Portugal",
+      "region": "Guimarães",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "ESANN",
       "description": "European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning",
       "sub": "AI",
@@ -60753,7 +60805,7 @@
       "year": 2027,
       "id": "eurosys2027",
       "link": "https://2027.eurosys.org/",
-      "date": "April 19-23, 2027",
+      "date": "April 19-22, 2027",
       "place": "Rabat, Morocco",
       "country": "Morocco",
       "region": "Rabat",
@@ -65208,6 +65260,32 @@
         {
           "deadline": "2027-02-05 23:59:59",
           "abstract_deadline": "2027-01-29 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "WISE",
+      "description": "International Conference on Web Information Systems Engineering",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "thcpl_rank": "N",
+      "dblp": "wise",
+      "year": 2027,
+      "id": "wise27",
+      "link": "https://www.wise-conferences.org/2027/index.html",
+      "date": "November 1-5, 2027",
+      "place": "Hangzhou, China",
+      "country": "China",
+      "region": "Hangzhou",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
