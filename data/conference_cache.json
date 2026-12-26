@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T07:28:32.456981+00:00",
+  "fetched_at": "2026-12-26T07:00:55.307263+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -316,7 +316,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2021,
@@ -9719,7 +9719,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2022,
@@ -19157,7 +19157,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2023,
@@ -28817,7 +28817,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2024,
@@ -38705,7 +38705,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2025,
@@ -48608,7 +48608,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2026,
@@ -58734,7 +58734,7 @@
       "sub_name": "人工智能",
       "sub_name_en": "Artificial Intelligence",
       "ccf_rank": "B",
-      "core_rank": "A*",
+      "core_rank": "A",
       "thcpl_rank": "B",
       "dblp": "ifaamas",
       "year": 2027,
@@ -59762,7 +59762,7 @@
       "year": 2027,
       "id": "concur27",
       "link": "https://www.cs.vu.nl/~wanf/profactivities.html",
-      "date": "September 6-10, 2027",
+      "date": "September 7-10, 2027",
       "place": "Lucca, Italy",
       "country": "Italy",
       "region": "Lucca",
@@ -59771,7 +59771,7 @@
         {
           "deadline": "TBD",
           "abstract_deadline": null,
-          "comment": "Part of CONQEST 2027"
+          "comment": "Part of CONFEST 2027"
         }
       ]
     },
@@ -64574,6 +64574,11 @@
           "deadline": "2026-07-26 23:59:59",
           "abstract_deadline": "2026-07-19 23:59:59",
           "comment": "1st round of 2 total rounds"
+        },
+        {
+          "deadline": "2027-01-25 23:59:59",
+          "abstract_deadline": "2027-01-18 23:59:59",
+          "comment": "2nd round of 2 total rounds"
         }
       ]
     },
@@ -65427,6 +65432,32 @@
           "deadline": "TBD",
           "abstract_deadline": null,
           "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "ICPR",
+      "description": "International Conference on Pattern Recognition",
+      "sub": "AI",
+      "sub_name": "人工智能",
+      "sub_name_en": "Artificial Intelligence",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "B",
+      "dblp": "icpr",
+      "year": 2028,
+      "id": "icpr28",
+      "link": "https://icpr2028.org/",
+      "date": "August 20-24, 2028",
+      "place": "Sydney, Australia",
+      "country": "Australia",
+      "region": "Sydney",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": "Preliminary CFP lists paper submission deadline as January 2028 (exact date TBD)"
         }
       ]
     },
