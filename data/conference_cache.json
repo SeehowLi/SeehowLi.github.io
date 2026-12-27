@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T07:00:55.307263+00:00",
+  "fetched_at": "2026-12-27T06:53:40.462604+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -50658,7 +50658,7 @@
       "dblp": "conll",
       "year": 2026,
       "id": "conll26",
-      "link": "https://www.conll.org/",
+      "link": "https://www.conll.org/2026",
       "date": "July 3 - 4, 2026",
       "place": "San Diego, California, United States",
       "country": "United States",
@@ -59148,6 +59148,32 @@
       ]
     },
     {
+      "title": "BMVC",
+      "description": "British Machine Vision Conference",
+      "sub": "AI",
+      "sub_name": "人工智能",
+      "sub_name_en": "Artificial Intelligence",
+      "ccf_rank": "C",
+      "core_rank": "A",
+      "thcpl_rank": "B",
+      "dblp": "bmvc",
+      "year": 2027,
+      "id": "bmvc27",
+      "link": "https://bmvc2027.bmva.org/",
+      "date": "September 13-16, 2027",
+      "place": "Bath, UK",
+      "country": "UK",
+      "region": "Bath",
+      "timezone": "UTC+0",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "BlockSys",
       "description": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
       "sub": "SC",
@@ -60035,6 +60061,32 @@
       ]
     },
     {
+      "title": "CoNLL",
+      "description": "Conference on Computational Natural Language Learning",
+      "sub": "AI",
+      "sub_name": "人工智能",
+      "sub_name_en": "Artificial Intelligence",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "N",
+      "dblp": "conll",
+      "year": 2027,
+      "id": "conll27",
+      "link": "https://www.conll.org/2027",
+      "date": "August 18-19, 2027",
+      "place": "Kyoto, Japan",
+      "country": "Japan",
+      "region": "Kyoto",
+      "timezone": "UTC-12",
+      "timeline": [
+        {
+          "deadline": "2027-03-18 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "CogSci",
       "description": "Annual Meeting of the Cognitive Science Society",
       "sub": "MX",
@@ -60519,6 +60571,32 @@
           "deadline": "TBD",
           "abstract_deadline": null,
           "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "EMNLP",
+      "description": "The annual Conference on Empirical Methods in Natural Language Processing",
+      "sub": "AI",
+      "sub_name": "人工智能",
+      "sub_name_en": "Artificial Intelligence",
+      "ccf_rank": "B",
+      "core_rank": "A*",
+      "thcpl_rank": "A",
+      "dblp": "emnlp",
+      "year": 2027,
+      "id": "emnlp27",
+      "link": "https://2027.emnlp.org/",
+      "date": "November 2-7, 2027",
+      "place": "Barceló Maya Riviera, Mexico",
+      "country": "Mexico",
+      "region": "Barceló Maya Riviera",
+      "timezone": "UTC-12",
+      "timeline": [
+        {
+          "deadline": "2027-04-05 23:59:59",
+          "abstract_deadline": null,
+          "comment": "ARR Submission"
         }
       ]
     },
@@ -62806,9 +62884,9 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": null,
-          "comment": ""
+          "deadline": "2027-03-15 23:59:59",
+          "abstract_deadline": "2027-03-08 23:59:59",
+          "comment": "Tentative deadlines"
         }
       ]
     },
@@ -65582,6 +65660,32 @@
           "deadline": "2027-10-17 23:59:59",
           "abstract_deadline": "2027-10-10 23:59:59",
           "comment": "round 4"
+        }
+      ]
+    },
+    {
+      "title": "VLDB",
+      "description": "International Conference on Very Large Data Bases",
+      "sub": "DB",
+      "sub_name": "数据库/数据挖掘/内容检索",
+      "sub_name_en": "Database/Data Mining/Information Retrieval",
+      "ccf_rank": "A",
+      "core_rank": "A*",
+      "thcpl_rank": "A",
+      "dblp": "vldb",
+      "year": 2028,
+      "id": "vldb28",
+      "link": "https://www.vldb.org/2028/",
+      "date": "August 28 - September 1, 2028",
+      "place": "Marrakech, Morocco",
+      "country": "Morocco",
+      "region": "Marrakech",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
         }
       ]
     }
