@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T06:53:40.462604+00:00",
+  "fetched_at": "2026-12-28T07:48:59.909369+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -58977,6 +58977,32 @@
       ]
     },
     {
+      "title": "APPT",
+      "description": "International Symposium on Advanced Parallel Programming Technologies",
+      "sub": "DS",
+      "sub_name": "计算机体系结构/并行与分布计算/存储系统",
+      "sub_name_en": "Computer Architecture/Parallel Programming/Storage Technology",
+      "ccf_rank": "C",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "appt",
+      "year": 2027,
+      "id": "appt2027",
+      "link": "https://www.appt-conference.com/2027",
+      "date": "August 5-8, 2027",
+      "place": "Jeju, Republic of Korea",
+      "country": "Republic of Korea",
+      "region": "Jeju",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "APWeb-WAIM",
       "description": "APWeb-WAIM joint international conference on Web and Big Data",
       "sub": "DB",
@@ -62858,7 +62884,7 @@
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "2027-01-10 23:59:59",
+          "deadline": "2027-01-15 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
