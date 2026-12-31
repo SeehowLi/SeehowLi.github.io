@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T07:41:15.124540+00:00",
+  "fetched_at": "2026-12-31T07:44:35.742535+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -54714,14 +54714,14 @@
       "year": 2026,
       "id": "ispa26",
       "link": "https://ieee-ai-for-science.org/2026/ispa/",
-      "date": "December 27-30, 2026",
+      "date": "December 27-31, 2026",
       "place": "Kuala Lumpur, Malaysia",
       "country": "Malaysia",
       "region": "Kuala Lumpur",
       "timezone": "AoE",
       "timeline": [
         {
-          "deadline": "2026-09-30 23:59:59",
+          "deadline": "2026-10-15 23:59:59",
           "abstract_deadline": null,
           "comment": ""
         }
@@ -62289,6 +62289,32 @@
       ]
     },
     {
+      "title": "ICPP",
+      "description": "International Conference on Parallel Processing",
+      "sub": "DS",
+      "sub_name": "计算机体系结构/并行与分布计算/存储系统",
+      "sub_name_en": "Computer Architecture/Parallel Programming/Storage Technology",
+      "ccf_rank": "B",
+      "core_rank": "B",
+      "thcpl_rank": "B",
+      "dblp": "icpp",
+      "year": 2027,
+      "id": "icpp27",
+      "link": "https://icpp2027.github.io/",
+      "date": "September 13-17, 2027",
+      "place": "Sapporo, Japan",
+      "country": "Japan",
+      "region": "Sapporo",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "ICPR",
       "description": "International Conference on Pattern Recognition",
       "sub": "AI",
@@ -63177,6 +63203,32 @@
       ]
     },
     {
+      "title": "ITC",
+      "description": "International Test Conference",
+      "sub": "DS",
+      "sub_name": "计算机体系结构/并行与分布计算/存储系统",
+      "sub_name_en": "Computer Architecture/Parallel Programming/Storage Technology",
+      "ccf_rank": "B",
+      "core_rank": "A",
+      "thcpl_rank": "N",
+      "dblp": "itc",
+      "year": 2027,
+      "id": "itc2027",
+      "link": "https://www.itctestweek.org/",
+      "date": "October 10-15, 2027",
+      "place": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+      "country": "USA",
+      "region": "Grand Hyatt San Antonio Riverwalk, TX",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-04-09 23:59:59",
+          "abstract_deadline": "2027-03-05 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "IUI",
       "description": "ACM Conference on Intelligent User Interfaces",
       "sub": "HI",
@@ -63282,6 +63334,32 @@
           "deadline": "2027-02-10 11:59:59",
           "abstract_deadline": null,
           "comment": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC."
+        }
+      ]
+    },
+    {
+      "title": "JCC",
+      "description": "International Conference on JointCloud Computing",
+      "sub": "DS",
+      "sub_name": "计算机体系结构/并行与分布计算/存储系统",
+      "sub_name_en": "Computer Architecture/Parallel Programming/Storage Technology",
+      "ccf_rank": "C",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "N",
+      "year": 2027,
+      "id": "jcc2027",
+      "link": "https://ieee-cisose-congress.org/2027/jcc/",
+      "date": "June 8-11, 2027",
+      "place": "Oxford Brookes University, Oxford, UK",
+      "country": "UK",
+      "region": "Oxford Brookes University, Oxford",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-02-01 23:59:59",
+          "abstract_deadline": "2027-01-25 23:59:59",
+          "comment": "Regular research papers"
         }
       ]
     },
