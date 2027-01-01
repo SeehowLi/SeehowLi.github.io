@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T07:44:35.742535+00:00",
+  "fetched_at": "2027-01-01T07:55:40.327623+00:00",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "categories": {
     "DS": {
@@ -59551,14 +59551,9 @@
           "comment": "Schedule for TCHES Volume 2027/2"
         },
         {
-          "deadline": "2027-01-15 23:59:59",
+          "deadline": "2027-02-15 23:59:59",
           "abstract_deadline": null,
-          "comment": "Schedule for TCHES Volume 2027/3"
-        },
-        {
-          "deadline": "2027-04-15 23:59:59",
-          "abstract_deadline": null,
-          "comment": "Schedule for TCHES Volume 2027/4"
+          "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
         }
       ]
     },
@@ -60103,6 +60098,32 @@
         {
           "deadline": "2026-11-16 23:59:59",
           "abstract_deadline": "2026-11-10 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "Cloud",
+      "description": "IEEE International Conference on Cloud Computing",
+      "sub": "MX",
+      "sub_name": "交叉/综合/新兴",
+      "sub_name_en": "Interdiscipline/Mixture/Emerging",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "B",
+      "dblp": "IEEEcloud",
+      "year": 2027,
+      "id": "cloud27",
+      "link": "https://services.conferences.computer.org/2027/cloud-2027/",
+      "date": "July 5-9, 2027",
+      "place": "Abu Dhabi, UAE",
+      "country": "UAE",
+      "region": "Abu Dhabi",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-03-03 23:59:59",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
@@ -62497,6 +62518,32 @@
       ]
     },
     {
+      "title": "ICWS",
+      "description": "IEEE International Conference on Web Services (Research Track)",
+      "sub": "SE",
+      "sub_name": "软件工程/系统软件/程序设计语言",
+      "sub_name_en": "Software Engineering/Operating System/Programming Language Design",
+      "ccf_rank": "B",
+      "core_rank": "A",
+      "thcpl_rank": "B",
+      "dblp": "icws",
+      "year": 2027,
+      "id": "icws27",
+      "link": "https://services.conferences.computer.org/2027/icws-2027/",
+      "date": "July 5-9, 2027",
+      "place": "Abu Dhabi, UAE",
+      "country": "UAE",
+      "region": "Abu Dhabi",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-03-03 23:59:59",
+          "abstract_deadline": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "ICWSM",
       "description": "The International AAAI Conference on Web and Social Media",
       "sub": "HI",
@@ -64137,6 +64184,32 @@
       ]
     },
     {
+      "title": "PODC",
+      "description": "ACM Symposium on Principles of Distributed Computing",
+      "sub": "DS",
+      "sub_name": "计算机体系结构/并行与分布计算/存储系统",
+      "sub_name_en": "Computer Architecture/Parallel Programming/Storage Technology",
+      "ccf_rank": "B",
+      "core_rank": "A*",
+      "thcpl_rank": "B",
+      "dblp": "podc",
+      "year": 2027,
+      "id": "podc27",
+      "link": "https://www.podc.org/podc2027/",
+      "date": "June 21-25, 2027",
+      "place": "Reykjavik University, Reykjavik, Iceland",
+      "country": "Iceland",
+      "region": "Reykjavik University, Reykjavik",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-02-08 23:59:59",
+          "abstract_deadline": "2027-02-02 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
       "title": "PODS",
       "description": "ACM Symposium on Principles of Database Systems",
       "sub": "DB",
@@ -64299,6 +64372,32 @@
           "deadline": "2026-09-18 23:59:59",
           "abstract_deadline": "2026-09-11 23:59:59",
           "comment": "Extended deadlines"
+        }
+      ]
+    },
+    {
+      "title": "QRS",
+      "description": "IEEE International Conference on Software Quality, Reliability and Security",
+      "sub": "SE",
+      "sub_name": "软件工程/系统软件/程序设计语言",
+      "sub_name_en": "Software Engineering/Operating System/Programming Language Design",
+      "ccf_rank": "C",
+      "core_rank": "C",
+      "thcpl_rank": "N",
+      "dblp": "qrs",
+      "year": 2027,
+      "id": "qrs27",
+      "link": "https://qrs27.techconf.org/",
+      "date": "July 20-22, 2027",
+      "place": "Paris, France",
+      "country": "France",
+      "region": "Paris",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2027-04-20 23:59:59",
+          "abstract_deadline": "2027-04-06 23:59:59",
+          "comment": ""
         }
       ]
     },
@@ -64677,6 +64776,32 @@
         {
           "deadline": "2027-04-01 23:59:59",
           "abstract_deadline": "2027-03-25 23:59:59",
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "SEC",
+      "description": "ACM/IEEE Symposium on Edge Computing",
+      "sub": "DS",
+      "sub_name": "计算机体系结构/并行与分布计算/存储系统",
+      "sub_name_en": "Computer Architecture/Parallel Programming/Storage Technology",
+      "ccf_rank": "C",
+      "core_rank": "N",
+      "thcpl_rank": "N",
+      "dblp": "ieeesec",
+      "year": 2027,
+      "id": "sec2027",
+      "link": "https://www.acm-ieee-sec.org/2027/",
+      "date": "TBD",
+      "place": "Duke University, Durham, North Carolina, USA",
+      "country": "USA",
+      "region": "Duke University, Durham, North Carolina",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
           "comment": ""
         }
       ]
@@ -65635,6 +65760,37 @@
           "deadline": "2026-10-25 23:59:59",
           "abstract_deadline": "2026-10-18 23:59:59",
           "comment": ""
+        }
+      ]
+    },
+    {
+      "title": "WiSec",
+      "description": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+      "sub": "SC",
+      "sub_name": "网络与信息安全",
+      "sub_name_en": "Network and System Security",
+      "ccf_rank": "C",
+      "core_rank": "B",
+      "thcpl_rank": "B",
+      "dblp": "wisec",
+      "year": 2027,
+      "id": "wisec27",
+      "link": "https://ntu-dtc.github.io/wisec2027/",
+      "date": "June 29 - July 2, 2027",
+      "place": "Singapore",
+      "country": "Singapore",
+      "region": "Singapore",
+      "timezone": "AoE",
+      "timeline": [
+        {
+          "deadline": "2026-11-30 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Round 1"
+        },
+        {
+          "deadline": "2027-02-15 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Round 2"
         }
       ]
     },
